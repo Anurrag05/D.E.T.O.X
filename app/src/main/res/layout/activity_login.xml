@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_background"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DETOX"
+        android:textColor="@color/neon_blue"
+        android:textSize="56sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.2"
+        android:fontFamily="sans-serif-black"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DISTRACTION ELIMINATION TIME\nFOR OPTIMIZED EXECUTION"
+        android:textColor="@color/neon_blue"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="48dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome Back"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sign in to continue your focus"
+        android:textColor="@color/text_grey"
+        android:textSize="16sp"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/emailInput"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_input_box"
+        android:hint="Email Address"
+        android:textColorHint="#888888"
+        android:textColor="@color/white"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="20dp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/passwordInput"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_input_box"
+        android:hint="Password"
+        android:textColorHint="#888888"
+        android:textColor="@color/white"
+        android:inputType="textPassword"
+        android:paddingHorizontal="20dp"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tvForgotPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Forgot Password?"
+        android:textColor="@color/text_grey"
+        android:textSize="14sp"
+        android:textAlignment="viewEnd"
+        android:layout_marginBottom="16dp"
+        android:textStyle="bold"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/btnSignIn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="LOG IN"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:backgroundTint="@color/neon_blue"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"/>
+
+
+    <TextView
+        android:id="@+id/tvGoToSignup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New User? Create Account"
+        android:textColor="@color/white"
+        android:textSize="14sp"/>
+
+</LinearLayout>
